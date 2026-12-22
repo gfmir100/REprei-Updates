@@ -1,12 +1,12 @@
 {
-  "version": "1.0.2",
-  "notes": "Versão 1.0.2: buffers de 5, 10 e até 30 minutos (atalhos de 2, 5 e 10 min e campo personalizado); captura de janela isolada com PrintWindow (a janela selecionada aparece sozinha mesmo com outras janelas na frente, sem barra de título e sem o REprei); salvamento rápido de buffers longos sem sondar cada segmento.",
-  "publishedAt": "2026-12-22T14:55:26.370Z",
+  "version": "1.0.3",
+  "notes": "Versão 1.0.3: a key fica salva após a ativação (com cópia de segurança em LocalAppData) e só é pedida novamente ao expirar, ser revogada ou removida; captura muito mais leve — os frames vão do capturador nativo direto para o FFmpeg por named pipe, sem passar pelo processo do app; janela visível é lida da tela sem re-renderizar o app capturado e janela coberta usa captura isolada; buffers de até 30 minutos e demais correções da 1.0.2.",
+  "publishedAt": "2026-12-22T15:30:39.070Z",
   "asset": {
-    "name": "REprei-1.0.2-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.2/REprei-1.0.2-portable.exe",
-    "size": 152395134,
-    "sha256": "5a4d66f614e852aaf318b869034a2cd531a8da61d68ff46f5780317effac36f0"
+    "name": "REprei-1.0.3-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.3/REprei-1.0.3-portable.exe",
+    "size": 152407097,
+    "sha256": "897285cdbedaa7ed0337280b87faf736b37781b1c6de365b0e15e55a461f6197"
   },
   "revokedLicenseIds": []
 }
