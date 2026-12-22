@@ -1,12 +1,12 @@
 {
-  "version": "1.0.0",
-  "notes": "Primeira versão pública do REprei: captura nativa com buffer circular, editor sem perda com corte preciso, envio direto ao YouTube, ativação por key e atualizações automáticas.",
-  "publishedAt": "2026-12-22T13:38:25.493Z",
+  "version": "1.0.1",
+  "notes": "Correções da versão 1.0.1: captura nativa sem fazer o ponteiro do mouse piscar; captura de janela específica isolada (sem o REprei e sem a barra de título); janela minimizada automaticamente durante o buffer e restaurada ao salvar; atalho global Alt + / por hook nativo, funcionando em segundo plano, em teclado ABNT2 e mesmo se outro programa usar a combinação; janela selecionada, duração e demais opções agora ficam salvas entre capturas e reinícios.",
+  "publishedAt": "2026-12-22T14:27:51.997Z",
   "asset": {
-    "name": "REprei-1.0.0-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.0/REprei-1.0.0-portable.exe",
-    "size": 152393557,
-    "sha256": "8f444d372b18e090fdcab14fb2b12d45f84338e99797ae65eed6bdc8e9520a03"
+    "name": "REprei-1.0.1-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.1/REprei-1.0.1-portable.exe",
+    "size": 152399740,
+    "sha256": "19d371d4f7201f1c0aacf809f8e67774f21447bcc8c920f67d6ad0934050dcf5"
   },
   "revokedLicenseIds": []
 }
