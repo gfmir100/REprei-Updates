@@ -1,12 +1,12 @@
 {
-  "version": "1.0.4",
-  "notes": "Versão 1.0.4: muito mais leve com o buffer ativo. Sem encoder de hardware os perfis são limitados automaticamente a 30 fps (Econômico 720p/15, Equilibrado 900p/30, Qualidade 1080p/30); com hardware, Equilibrado 1080p/30 e Qualidade 1080p/60. O capturador nativo agora reduz a resolução antes do pipe e o FFmpeg recebe os frames já no tamanho final, cortando cópias e uso de CPU. Medido no perfil Qualidade em CPU: Electron ~0%, capturador ~13% e FFmpeg ~28% de um único núcleo.",
-  "publishedAt": "2026-12-22T15:54:33.331Z",
+  "version": "1.0.5",
+  "notes": "Versão 1.0.5: novo botão Publicar na barra do editor, ao lado de Exportar. Ele exporta o vídeo já editado (com os cortes e trechos removidos) e abre direto a aba YouTube com o arquivo selecionado, título preenchido e formulário pronto para escolher visibilidade e enviar.",
+  "publishedAt": "2026-12-22T16:17:35.754Z",
   "asset": {
-    "name": "REprei-1.0.4-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.4/REprei-1.0.4-portable.exe",
-    "size": 152401771,
-    "sha256": "0804453dab59dccf1c1c024e434f87d8973b1a8b5047eae2425312bfa56e2a2b"
+    "name": "REprei-1.0.5-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.5/REprei-1.0.5-portable.exe",
+    "size": 152393821,
+    "sha256": "8015fed4669d52b63bd056986ccdc66e62b6acb7b12b36f2ec6cf627ebe2bb01"
   },
   "revokedLicenseIds": []
 }
