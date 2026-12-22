@@ -1,12 +1,12 @@
 {
-  "version": "1.0.1",
-  "notes": "Correções da versão 1.0.1: captura nativa sem fazer o ponteiro do mouse piscar; captura de janela específica isolada (sem o REprei e sem a barra de título); janela minimizada automaticamente durante o buffer e restaurada ao salvar; atalho global Alt + / por hook nativo, funcionando em segundo plano, em teclado ABNT2 e mesmo se outro programa usar a combinação; janela selecionada, duração e demais opções agora ficam salvas entre capturas e reinícios.",
-  "publishedAt": "2026-12-22T14:27:51.997Z",
+  "version": "1.0.2",
+  "notes": "Versão 1.0.2: buffers de 5, 10 e até 30 minutos (atalhos de 2, 5 e 10 min e campo personalizado); captura de janela isolada com PrintWindow (a janela selecionada aparece sozinha mesmo com outras janelas na frente, sem barra de título e sem o REprei); salvamento rápido de buffers longos sem sondar cada segmento.",
+  "publishedAt": "2026-12-22T14:55:26.370Z",
   "asset": {
-    "name": "REprei-1.0.1-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.1/REprei-1.0.1-portable.exe",
-    "size": 152399740,
-    "sha256": "19d371d4f7201f1c0aacf809f8e67774f21447bcc8c920f67d6ad0934050dcf5"
+    "name": "REprei-1.0.2-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.2/REprei-1.0.2-portable.exe",
+    "size": 152395134,
+    "sha256": "5a4d66f614e852aaf318b869034a2cd531a8da61d68ff46f5780317effac36f0"
   },
   "revokedLicenseIds": []
 }
