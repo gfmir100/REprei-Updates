@@ -1,12 +1,12 @@
 {
-  "version": "1.0.8",
-  "notes": "Versão 1.0.8 — áudio do sistema nativo (o que você ouve).\n\n- Nova opção no seletor de áudio: **Áudio do sistema (o que você ouve)**. Captura pelo WASAPI loopback do Windows o som que está tocando no PC (jogo, vídeo, chamadas), no dispositivo de saída padrão — sem precisar de Mixagem estéreo (Stereo Mix) nem cabo virtual.\n- Microfones e dispositivos DirectShow continuam disponíveis; escolha \"Sem áudio\" para replay mudo.\n- O auxiliar nativo `reprei-audio.exe` entrega PCM float direto ao FFmpeg por named pipe, mantém a linha do tempo com silêncio quando nada está tocando e alinha a quantidade de amostras ao relógio do vídeo (sem atraso inicial de pré-buffer).\n- Se o áudio do sistema falhar (sem dispositivo de reprodução ativo etc.), o buffer inicia sem áudio e avisa, como já acontece com microfone.\n- 75 testes automatizados passando; captura real validada com som (tom de 440 Hz detectado no replay) e em silêncio.\n",
-  "publishedAt": "2026-12-27T12:34:48.537Z",
+  "version": "1.0.9",
+  "notes": "Versão 1.0.9 — o buffer não para mais quando a janela capturada é minimizada.\n\n- Captura de janela específica: ao minimizar a janela selecionada, o buffer continua ativo repetindo o último quadro capturado (o áudio, se ligado, segue normalmente). Ao restaurar a janela, a captura volta ao vivo sem interromper o buffer.\n- Fechar a janela ainda encerra a captura com aviso; apenas minimizar mantém o buffer.\n- 75 testes automatizados passando.\n",
+  "publishedAt": "2026-12-27T15:18:04.325Z",
   "asset": {
-    "name": "REprei-1.0.8-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.8/REprei-1.0.8-portable.exe",
-    "size": 152436812,
-    "sha256": "3baa052a95ab4e879996b480d23c60c46d7917b49c9e680c955e40dbdd4409be"
+    "name": "REprei-1.0.9-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.9/REprei-1.0.9-portable.exe",
+    "size": 152439290,
+    "sha256": "088fff80c04defb0441846db5f36241a67135d6fa4fdd4e2acb70e407ec3da1a"
   },
   "revokedLicenseIds": []
 }
