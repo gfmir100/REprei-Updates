@@ -1,12 +1,12 @@
 {
-  "version": "1.0.6",
-  "notes": "Versão 1.0.6 — buffer muito mais leve, áudio corrigido, editor/UI renovados e YouTube mais prático.\n\n- **Buffer/PC fraco**: capturador nativo sem cópia extra por quadro, timer de alta resolução, escala rápida em downscale de PCs fracos/intermediários e perfis automáticos por tipo de PC (fraco/intermediário/forte). O uso do REprei caiu ~37–44% no teste e a captura ficou em tempo real (~0,97–0,98x), sem stalls de rotação; `--repeat-on-lag` evita câmera lenta e dessincronia.\n- **Áudio**: lista de dispositivos DirectShow corrigida para o FFmpeg 6.1 (microfone/loopback), seleção preservada, fallback automático para sem áudio com aviso e primeiro segmento sempre com 2 s (corrigida a duplicação de 4 s que ocorria com áudio a 24 fps).\n- **Editor e UI**: timeline mais clara com trechos removidos e keyframes, atalhos visíveis, **Refazer** funcionando, fluxo Publicar/YouTube simplificado, seletor de áudio mais informativo e menor consumo em repouso.\n- **YouTube**: upload resumable com retomada após queda/fechamento, mensagens acionáveis para 403/access_denied (modo teste/usuários de teste), cota/limite/canal, fallback para o YouTube Studio e validações mais seguras.\n- **Testes**: 73 testes automatizados passando; QA ativo aprovou fluxo 26/26, buffer, áudio e YouTube.\n",
-  "publishedAt": "2026-12-27T00:50:49.176Z",
+  "version": "1.0.7",
+  "notes": "Versão 1.0.7 — REprei no relógio (bandeja) e início automático com o Windows.\n\n- **Fechar mantendo no relógio**: clicar no X agora esconde a janela; o REprei continua em segundo plano com o buffer ativo e o atalho global funcionando. Clique no ícone perto do relógio para abrir de novo. O menu do ícone tem Abrir REprei, status do buffer, Salvar replay, Iniciar/Parar buffer, Ajustes e Sair do REprei.\n- **Iniciar com o Windows**: opção em Ajustes → Inicialização e bandeja; o app abre minimizado no relógio.\n- **Já iniciar o buffer ao ligar o PC**: usa a fonte, duração, qualidade e áudio salvos; se a janela do jogo ainda não existir, tenta novamente por até 3 minutos e avisa pelo ícone se não conseguir.\n- Opção para desligar o “fechar para a bandeja” (X encerra de verdade).\n- 74 testes automatizados passando.\n",
+  "publishedAt": "2026-12-27T01:51:13.614Z",
   "asset": {
-    "name": "REprei-1.0.6-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.6/REprei-1.0.6-portable.exe",
-    "size": 152436510,
-    "sha256": "4f6631df66d5981c16cf32095475a705299b03c27dd1bfd112c748be82a02c15"
+    "name": "REprei-1.0.7-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.7/REprei-1.0.7-portable.exe",
+    "size": 152436190,
+    "sha256": "5a831e137643fd725d2980061d958acefe8a16f38b985d48dfb0112b4a4df241"
   },
   "revokedLicenseIds": []
 }
