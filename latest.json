@@ -1,12 +1,12 @@
 {
-  "version": "1.0.7",
-  "notes": "Versão 1.0.7 — REprei no relógio (bandeja) e início automático com o Windows.\n\n- **Fechar mantendo no relógio**: clicar no X agora esconde a janela; o REprei continua em segundo plano com o buffer ativo e o atalho global funcionando. Clique no ícone perto do relógio para abrir de novo. O menu do ícone tem Abrir REprei, status do buffer, Salvar replay, Iniciar/Parar buffer, Ajustes e Sair do REprei.\n- **Iniciar com o Windows**: opção em Ajustes → Inicialização e bandeja; o app abre minimizado no relógio.\n- **Já iniciar o buffer ao ligar o PC**: usa a fonte, duração, qualidade e áudio salvos; se a janela do jogo ainda não existir, tenta novamente por até 3 minutos e avisa pelo ícone se não conseguir.\n- Opção para desligar o “fechar para a bandeja” (X encerra de verdade).\n- 74 testes automatizados passando.\n",
-  "publishedAt": "2026-12-27T01:51:13.614Z",
+  "version": "1.0.8",
+  "notes": "Versão 1.0.8 — áudio do sistema nativo (o que você ouve).\n\n- Nova opção no seletor de áudio: **Áudio do sistema (o que você ouve)**. Captura pelo WASAPI loopback do Windows o som que está tocando no PC (jogo, vídeo, chamadas), no dispositivo de saída padrão — sem precisar de Mixagem estéreo (Stereo Mix) nem cabo virtual.\n- Microfones e dispositivos DirectShow continuam disponíveis; escolha \"Sem áudio\" para replay mudo.\n- O auxiliar nativo `reprei-audio.exe` entrega PCM float direto ao FFmpeg por named pipe, mantém a linha do tempo com silêncio quando nada está tocando e alinha a quantidade de amostras ao relógio do vídeo (sem atraso inicial de pré-buffer).\n- Se o áudio do sistema falhar (sem dispositivo de reprodução ativo etc.), o buffer inicia sem áudio e avisa, como já acontece com microfone.\n- 75 testes automatizados passando; captura real validada com som (tom de 440 Hz detectado no replay) e em silêncio.\n",
+  "publishedAt": "2026-12-27T12:34:48.537Z",
   "asset": {
-    "name": "REprei-1.0.7-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.7/REprei-1.0.7-portable.exe",
-    "size": 152436190,
-    "sha256": "5a831e137643fd725d2980061d958acefe8a16f38b985d48dfb0112b4a4df241"
+    "name": "REprei-1.0.8-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.8/REprei-1.0.8-portable.exe",
+    "size": 152436812,
+    "sha256": "3baa052a95ab4e879996b480d23c60c46d7917b49c9e680c955e40dbdd4409be"
   },
   "revokedLicenseIds": []
 }
