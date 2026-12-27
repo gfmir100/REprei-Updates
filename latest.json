@@ -1,12 +1,12 @@
 {
-  "version": "1.0.9",
-  "notes": "Versão 1.0.9 — o buffer não para mais quando a janela capturada é minimizada.\n\n- Captura de janela específica: ao minimizar a janela selecionada, o buffer continua ativo repetindo o último quadro capturado (o áudio, se ligado, segue normalmente). Ao restaurar a janela, a captura volta ao vivo sem interromper o buffer.\n- Fechar a janela ainda encerra a captura com aviso; apenas minimizar mantém o buffer.\n- 75 testes automatizados passando.\n",
-  "publishedAt": "2026-12-27T15:18:04.325Z",
+  "version": "1.0.10",
+  "notes": "Versão 1.0.10 — minimizar funciona também ao iniciar o buffer + captura ainda mais leve.\n\n- Buffer com janela minimizada: corrigido também o caso de **iniciar o buffer com a janela já minimizada** (antes dava erro de janela minimizada/vazia). O REprei calcula o tamanho restaurado da janela, começa com quadro preto e passa a capturar ao vivo quando a janela é restaurada.\n- Prioridade do capturador e do FFmpeg do buffer alterada para **Idle (ocioso)**: o jogo e o sistema têm prioridade total; o buffer continua gravando normalmente.\n- Captura com BitBlt direto quando a fonte e a saída diferem só por arredondamento de 1 px (ex.: 1212x681 → 1212x680), eliminando o StretchBlt desnecessário por quadro.\n- 75 testes automatizados passando.\n",
+  "publishedAt": "2026-12-27T16:34:39.513Z",
   "asset": {
-    "name": "REprei-1.0.9-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.9/REprei-1.0.9-portable.exe",
-    "size": 152439290,
-    "sha256": "088fff80c04defb0441846db5f36241a67135d6fa4fdd4e2acb70e407ec3da1a"
+    "name": "REprei-1.0.10-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.10/REprei-1.0.10-portable.exe",
+    "size": 154799124,
+    "sha256": "ec528697e5c4d73512ac04c601d7dcdd257486ac766555d67cba3b6b51d5c5d8"
   },
   "revokedLicenseIds": []
 }
