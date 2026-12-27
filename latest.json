@@ -1,12 +1,12 @@
 {
-  "version": "1.0.5",
-  "notes": "Versão 1.0.5: novo botão Publicar na barra do editor, ao lado de Exportar. Ele exporta o vídeo já editado (com os cortes e trechos removidos) e abre direto a aba YouTube com o arquivo selecionado, título preenchido e formulário pronto para escolher visibilidade e enviar.",
-  "publishedAt": "2026-12-22T16:17:35.754Z",
+  "version": "1.0.6",
+  "notes": "Versão 1.0.6 — buffer muito mais leve, áudio corrigido, editor/UI renovados e YouTube mais prático.\n\n- **Buffer/PC fraco**: capturador nativo sem cópia extra por quadro, timer de alta resolução, escala rápida em downscale de PCs fracos/intermediários e perfis automáticos por tipo de PC (fraco/intermediário/forte). O uso do REprei caiu ~37–44% no teste e a captura ficou em tempo real (~0,97–0,98x), sem stalls de rotação; `--repeat-on-lag` evita câmera lenta e dessincronia.\n- **Áudio**: lista de dispositivos DirectShow corrigida para o FFmpeg 6.1 (microfone/loopback), seleção preservada, fallback automático para sem áudio com aviso e primeiro segmento sempre com 2 s (corrigida a duplicação de 4 s que ocorria com áudio a 24 fps).\n- **Editor e UI**: timeline mais clara com trechos removidos e keyframes, atalhos visíveis, **Refazer** funcionando, fluxo Publicar/YouTube simplificado, seletor de áudio mais informativo e menor consumo em repouso.\n- **YouTube**: upload resumable com retomada após queda/fechamento, mensagens acionáveis para 403/access_denied (modo teste/usuários de teste), cota/limite/canal, fallback para o YouTube Studio e validações mais seguras.\n- **Testes**: 73 testes automatizados passando; QA ativo aprovou fluxo 26/26, buffer, áudio e YouTube.\n",
+  "publishedAt": "2026-12-27T00:50:49.176Z",
   "asset": {
-    "name": "REprei-1.0.5-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.5/REprei-1.0.5-portable.exe",
-    "size": 152393821,
-    "sha256": "8015fed4669d52b63bd056986ccdc66e62b6acb7b12b36f2ec6cf627ebe2bb01"
+    "name": "REprei-1.0.6-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.6/REprei-1.0.6-portable.exe",
+    "size": 152436510,
+    "sha256": "4f6631df66d5981c16cf32095475a705299b03c27dd1bfd112c748be82a02c15"
   },
   "revokedLicenseIds": []
 }
