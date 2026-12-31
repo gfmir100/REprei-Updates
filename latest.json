@@ -1,12 +1,12 @@
 {
-  "version": "1.0.11",
-  "notes": "Versão 1.0.11 — excluir apaga da pasta e botão para abrir a pasta de salvos.\n\n- Replays recentes: o ícone de lixeira agora exclui o arquivo do disco (move para a Lixeira do Windows) e remove da lista, com confirmação. Se o arquivo estava aberto no editor, o editor é limpo.\n- Novo botão **Abrir pasta** no topo de Replays recentes (e botão **Abrir** ao lado da pasta de exportação em Ajustes) para acessar direto a pasta onde os replays e exportações são salvos.\n- Ícone de pasta em cada item de Replays recentes mostra o arquivo selecionado na pasta.\n- Excluir fica bloqueado enquanto o arquivo estiver sendo enviado ao YouTube ou usado em uma exportação em andamento.\n",
-  "publishedAt": "2026-12-27T17:32:05.640Z",
+  "version": "1.0.12",
+  "notes": "Versão 1.0.12 — corrige o \"Iniciando buffer...\" travado quando o jogo abre depois do PC.\n\n- Corrigido o bug em que o REprei ficava preso em **Iniciando buffer…** (com o botão Parar desabilitado) quando era iniciado pelo Windows antes de a janela do jogo existir: a tela não era avisada de que a tentativa falhou.\n- O início automático ao ligar o PC agora **aguarda a janela escolhida sem limite de tempo** enquanto o REprei estiver aberto (confere a cada 3 s) e inicia o buffer sozinho assim que a janela aparecer. Antes desistia após 3 minutos.\n- Estado de espera visível e cancelável: a tela inicial mostra **Aguardando a janela abrir…**, o botão **Cancelar espera** e o menu da bandeja têm a opção **Cancelar espera da janela**. O buffer também pode ser iniciado manualmente a qualquer momento.\n- Se o início automático falhar por outro motivo (áudio, encoder etc.), o REprei para de esperar, avisa pela bandeja e abre a janela com o erro correto.\n- A lista de janelas é atualizada ao focar o REprei e ao terminar a espera, evitando mostrar \"(não encontrada agora)\" para uma janela que já está aberta.\n- Mensagem de erro mais clara ao iniciar manualmente com a janela fechada.\n",
+  "publishedAt": "2026-12-31T02:14:54.795Z",
   "asset": {
-    "name": "REprei-1.0.11-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.11/REprei-1.0.11-portable.exe",
-    "size": 154806457,
-    "sha256": "a057e4587f3c0afb3c6a4ab4c8c020866a1883bd7b5d4166b6b54eaf607d488f"
+    "name": "REprei-1.0.12-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.12/REprei-1.0.12-portable.exe",
+    "size": 154815158,
+    "sha256": "980d36cbb8ebfe06b5a3c2d4f238e2fa5de10b2a12a23271c6ea6ef092d449f0"
   },
   "revokedLicenseIds": []
 }
