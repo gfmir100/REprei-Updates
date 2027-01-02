@@ -1,12 +1,12 @@
 {
-  "version": "1.0.12",
-  "notes": "Versão 1.0.12 — corrige o \"Iniciando buffer...\" travado quando o jogo abre depois do PC.\n\n- Corrigido o bug em que o REprei ficava preso em **Iniciando buffer…** (com o botão Parar desabilitado) quando era iniciado pelo Windows antes de a janela do jogo existir: a tela não era avisada de que a tentativa falhou.\n- O início automático ao ligar o PC agora **aguarda a janela escolhida sem limite de tempo** enquanto o REprei estiver aberto (confere a cada 3 s) e inicia o buffer sozinho assim que a janela aparecer. Antes desistia após 3 minutos.\n- Estado de espera visível e cancelável: a tela inicial mostra **Aguardando a janela abrir…**, o botão **Cancelar espera** e o menu da bandeja têm a opção **Cancelar espera da janela**. O buffer também pode ser iniciado manualmente a qualquer momento.\n- Se o início automático falhar por outro motivo (áudio, encoder etc.), o REprei para de esperar, avisa pela bandeja e abre a janela com o erro correto.\n- A lista de janelas é atualizada ao focar o REprei e ao terminar a espera, evitando mostrar \"(não encontrada agora)\" para uma janela que já está aberta.\n- Mensagem de erro mais clara ao iniciar manualmente com a janela fechada.\n",
-  "publishedAt": "2026-12-31T02:14:54.795Z",
+  "version": "1.0.13",
+  "notes": "Versão 1.0.13 — corrige o buffer que não iniciava (\"Não foi possível iniciar o componente de captura\") com o PC ocupado.\n\n- Causa: capturador, áudio do sistema e FFmpeg eram iniciados já em prioridade reduzida. Quando o jogo e outros apps ocupavam todos os núcleos da CPU, o auxiliar de captura nem chegava a iniciar dentro do tempo limite (4 s) e o buffer falhava com \"Não foi possível iniciar o componente de captura\". O mesmo podia acontecer com o áudio do sistema.\n- Agora capturador, áudio do sistema e FFmpeg **começam em prioridade Normal**, garantindo que o buffer inicie e grave mesmo com a máquina lotada.\n- Prioridade adaptativa: depois de o buffer estar rodando, já ter produzido segmentos e com folga de CPU (uso abaixo de 80%), eles passam para **prioridade reduzida (abaixo do normal)** para dar preferência ao jogo. Se a CPU encher (≥ 90%), o encoder ficar lento ou os segmentos pararem de avançar, voltam ao Normal pelo resto da sessão.\n- Tempo de espera do auxiliar de captura/áudio aumentado de 4 s para 8 s (partida a frio em PC lento).\n- Salvar replay não usa mais prioridade reduzida no FFmpeg de concatenação (salva mais rápido com o PC ocupado).\n- Inicialização com o Windows: o REprei nunca grava um caminho temporário (%TEMP%) como item de inicialização — se o app estiver rodando extraído em pasta temporária, mantém o executável portátil válido que já estiver registrado. Corrige o caso em que o Windows iniciava uma cópia antiga extraída em %TEMP% em vez do portátil atual.\n- 77 testes automatizados passando.\n",
+  "publishedAt": "2027-01-02T15:15:49.085Z",
   "asset": {
-    "name": "REprei-1.0.12-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.12/REprei-1.0.12-portable.exe",
-    "size": 154815158,
-    "sha256": "980d36cbb8ebfe06b5a3c2d4f238e2fa5de10b2a12a23271c6ea6ef092d449f0"
+    "name": "REprei-1.0.13-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.13/REprei-1.0.13-portable.exe",
+    "size": 154807284,
+    "sha256": "1ced6097f02ff6751f1fb6115d5654a371df4351d099ebab284d2fd4ef19f25f"
   },
   "revokedLicenseIds": []
 }
