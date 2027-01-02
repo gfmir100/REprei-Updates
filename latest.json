@@ -1,12 +1,12 @@
 {
-  "version": "1.0.13",
-  "notes": "Versão 1.0.13 — corrige o buffer que não iniciava (\"Não foi possível iniciar o componente de captura\") com o PC ocupado.\n\n- Causa: capturador, áudio do sistema e FFmpeg eram iniciados já em prioridade reduzida. Quando o jogo e outros apps ocupavam todos os núcleos da CPU, o auxiliar de captura nem chegava a iniciar dentro do tempo limite (4 s) e o buffer falhava com \"Não foi possível iniciar o componente de captura\". O mesmo podia acontecer com o áudio do sistema.\n- Agora capturador, áudio do sistema e FFmpeg **começam em prioridade Normal**, garantindo que o buffer inicie e grave mesmo com a máquina lotada.\n- Prioridade adaptativa: depois de o buffer estar rodando, já ter produzido segmentos e com folga de CPU (uso abaixo de 80%), eles passam para **prioridade reduzida (abaixo do normal)** para dar preferência ao jogo. Se a CPU encher (≥ 90%), o encoder ficar lento ou os segmentos pararem de avançar, voltam ao Normal pelo resto da sessão.\n- Tempo de espera do auxiliar de captura/áudio aumentado de 4 s para 8 s (partida a frio em PC lento).\n- Salvar replay não usa mais prioridade reduzida no FFmpeg de concatenação (salva mais rápido com o PC ocupado).\n- Inicialização com o Windows: o REprei nunca grava um caminho temporário (%TEMP%) como item de inicialização — se o app estiver rodando extraído em pasta temporária, mantém o executável portátil válido que já estiver registrado. Corrige o caso em que o Windows iniciava uma cópia antiga extraída em %TEMP% em vez do portátil atual.\n- 77 testes automatizados passando.\n",
-  "publishedAt": "2027-01-02T15:15:49.085Z",
+  "version": "1.0.14",
+  "notes": "Versão 1.0.14 — encontra a janela mesmo quando o cliente muda de índice (CMir4[1] → CMir4[2]).\n\n- O cliente do jogo (via Codex Time / SpiritMir4) reabriu como CMir4[2]; o REprei procurava exatamente CMir4[1] e parava com \"Captura interrompida\".\n- Agora, quando o título salvo termina em um índice numérico entre colchetes (ex.: CMir4[1]), o REprei usa primeiro a janela com o título exato e, se ela não existir, aceita uma janela visível com o mesmo nome e outro número (CMir4[2], CMir4[3]...). Vale para o início manual, o início automático ao ligar o PC e a troca de janela durante a captura.\n- A lista de janelas da tela inicial mostra e seleciona automaticamente a janela com o índice atual em vez de \"(não encontrada agora)\".\n- 77 testes automatizados passando.\n",
+  "publishedAt": "2027-01-02T15:49:19.946Z",
   "asset": {
-    "name": "REprei-1.0.13-portable.exe",
-    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.13/REprei-1.0.13-portable.exe",
-    "size": 154807284,
-    "sha256": "1ced6097f02ff6751f1fb6115d5654a371df4351d099ebab284d2fd4ef19f25f"
+    "name": "REprei-1.0.14-portable.exe",
+    "url": "https://github.com/gfmir100/REprei-Updates/releases/download/v1.0.14/REprei-1.0.14-portable.exe",
+    "size": 154798597,
+    "sha256": "ebe4dc7b2f02cc8a7bcf5b9df3bb9e21f51bf59c01a9eab9657dbd0a2b95003f"
   },
   "revokedLicenseIds": []
 }
